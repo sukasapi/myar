@@ -1,0 +1,53 @@
+/* CSS untuk memperbaiki masalah scroll */
+
+/* Reset overflow untuk halaman yang membutuhkan scroll */
+body.scroll-enabled {
+    overflow: auto !important;
+    height: auto !important;
+}
+
+html.scroll-enabled {
+    overflow: auto !important;
+    height: auto !important;
+}
+
+/* Pastikan container tidak membatasi scroll */
+.scroll-container {
+    overflow: visible !important;
+    height: auto !important;
+    min-height: 100vh;
+}
+
+/* Gallery specific scroll fixes */
+.gallery-page {
+    overflow: auto !important;
+    height: auto !important;
+    min-height: 100vh;
+}
+
+/* Home page specific scroll fixes */
+.home-page {
+    overflow: auto !important;
+    height: auto !important;
+    min-height: 100vh;
+}
+
+/* Override untuk halaman yang membutuhkan scroll */
+.page-with-scroll {
+    overflow: auto !important;
+    height: auto !important;
+    min-height: 100vh;
+}
+
+/* Mobile scroll fixes */
+@media (max-width: 768px) {
+    body.scroll-enabled {
+        overflow: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    html.scroll-enabled {
+        overflow: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+}

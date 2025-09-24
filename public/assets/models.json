@@ -1,0 +1,141 @@
+{
+  "models": [
+    {
+      "id": 1,
+      "title": "Baju Casual",
+      "description": "Model baju casual dengan desain modern dan nyaman untuk aktivitas sehari-hari",
+      "category": "fashion",
+      "tags": ["fashion", "clothing", "casual"],
+      "modelPath": "assets/baju.glb",
+      "previewIcon": "👕",
+      "arEnabled": true,
+      "fileSize": "2.3 MB",
+      "polygons": "15K",
+      "textures": "4"
+    },
+    {
+      "id": 2,
+      "title": "Kursi Gaming",
+      "description": "Kursi gaming ergonomis dengan fitur RGB lighting dan dukungan lumbar",
+      "category": "furniture",
+      "tags": ["gaming", "chair", "ergonomic"],
+      "modelPath": "assets/kursi-gaming.glb",
+      "previewIcon": "🪑",
+      "arEnabled": true,
+      "fileSize": "5.7 MB",
+      "polygons": "32K",
+      "textures": "6"
+    },
+    {
+      "id": 3,
+      "title": "Smartphone Pro",
+      "description": "Model smartphone flagship dengan detail kamera dan layar yang realistis",
+      "category": "electronics",
+      "tags": ["phone", "smartphone", "tech"],
+      "modelPath": "assets/smartphone.glb",
+      "previewIcon": "📱",
+      "arEnabled": true,
+      "fileSize": "3.1 MB",
+      "polygons": "18K",
+      "textures": "5"
+    },
+    {
+      "id": 4,
+      "title": "Sepatu Sneakers",
+      "description": "Sepatu sneakers dengan desain sporty dan detail tekstur yang menakjubkan",
+      "category": "fashion",
+      "tags": ["shoes", "sneakers", "sport"],
+      "modelPath": "assets/sepatu.glb",
+      "previewIcon": "👟",
+      "arEnabled": true,
+      "fileSize": "4.2 MB",
+      "polygons": "25K",
+      "textures": "7"
+    },
+    {
+      "id": 5,
+      "title": "Laptop Gaming",
+      "description": "Laptop gaming high-end dengan keyboard RGB dan ventilasi yang detail",
+      "category": "electronics",
+      "tags": ["laptop", "gaming", "computer"],
+      "modelPath": "assets/laptop.glb",
+      "previewIcon": "💻",
+      "arEnabled": true,
+      "fileSize": "6.8 MB",
+      "polygons": "28K",
+      "textures": "8"
+    },
+    {
+      "id": 6,
+      "title": "Patung Seni",
+      "description": "Karya seni patung modern dengan detail geometri yang kompleks",
+      "category": "art",
+      "tags": ["sculpture", "art", "modern"],
+      "modelPath": "assets/patung.glb",
+      "previewIcon": "🗿",
+      "arEnabled": false,
+      "fileSize": "8.5 MB",
+      "polygons": "45K",
+      "textures": "3"
+    },
+    {
+      "id": 7,
+      "title": "Meja Kerja",
+      "description": "Meja kerja minimalis dengan laci dan kompartemen penyimpanan",
+      "category": "furniture",
+      "tags": ["desk", "office", "minimalist"],
+      "modelPath": "assets/meja.glb",
+      "previewIcon": "🪑",
+      "arEnabled": true,
+      "fileSize": "3.9 MB",
+      "polygons": "22K",
+      "textures": "4"
+    },
+    {
+      "id": 8,
+      "title": "Headphone Pro",
+      "description": "Headphone profesional dengan kualitas audio tinggi dan desain premium",
+      "category": "electronics",
+      "tags": ["headphone", "audio", "premium"],
+      "modelPath": "assets/headphone.glb",
+      "previewIcon": "🎧",
+      "arEnabled": true,
+      "fileSize": "2.7 MB",
+      "polygons": "16K",
+      "textures": "5"
+    }
+  ],
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "icon": "👕",
+      "description": "Pakaian, sepatu, dan aksesoris fashion"
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture",
+      "icon": "🪑",
+      "description": "Perabotan rumah dan kantor"
+    },
+    {
+      "id": "electronics",
+      "name": "Elektronik",
+      "icon": "📱",
+      "description": "Gadget dan peralatan elektronik"
+    },
+    {
+      "id": "art",
+      "name": "Seni",
+      "icon": "🎨",
+      "description": "Karya seni dan dekorasi"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-01",
+    "totalModels": 8,
+    "arEnabledModels": 7,
+    "totalCategories": 4
+  }
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Three.js Viewer - 3D & AR Viewer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-4xl font-bold text-center mb-8">Test Three.js Viewer</h1>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Test 1: Original Three.js Viewer -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">🔧 Three.js Viewer Original</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer dengan model default</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer" class="block bg-blue-500 text-white px-4 py-2 rounded text-center hover:bg-blue-600">
+                        Test Original Viewer
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Test 2: Simple Three.js Viewer -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">⚡ Three.js Viewer Simple</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer sederhana dengan model default</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer-simple" class="block bg-green-500 text-white px-4 py-2 rounded text-center hover:bg-green-600">
+                        Test Simple Viewer
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Test 3: Three.js Viewer dengan Model 1 -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">👗 Fashion Beth 3D Render</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer dengan model fashion beth</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer/1" class="block bg-purple-500 text-white px-4 py-2 rounded text-center hover:bg-purple-600">
+                        Test dengan Model 1
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Test 4: Three.js Viewer dengan Model 2 -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">👘 Fashion Model Premium</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer dengan model premium</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer/2" class="block bg-pink-500 text-white px-4 py-2 rounded text-center hover:bg-pink-600">
+                        Test dengan Model 2
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Test 5: Three.js Viewer dengan Model 3 -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">👔 Fashion Model Classic</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer dengan model classic</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer/3" class="block bg-indigo-500 text-white px-4 py-2 rounded text-center hover:bg-indigo-600">
+                        Test dengan Model 3
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Test 6: Three.js Viewer dengan Model 4 -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">👕 Fashion Outfit Collection</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer dengan model outfit</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer/4" class="block bg-orange-500 text-white px-4 py-2 rounded text-center hover:bg-orange-600">
+                        Test dengan Model 4
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Test 7: Three.js Viewer dengan Model 5 -->
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-lg font-semibold mb-2">🎨 3D Model General</h3>
+                <p class="text-sm text-gray-600 mb-4">Test viewer dengan model general</p>
+                <div class="space-y-2">
+                    <a href="/three-viewer/5" class="block bg-teal-500 text-white px-4 py-2 rounded text-center hover:bg-teal-600">
+                        Test dengan Model 5
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8">
+            <a href="/" class="bg-purple-500 text-white px-6 py-3 rounded-lg hover:bg-purple-600 transition-colors">
+                Kembali ke Home
+            </a>
+            <a href="/gallery" class="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition-colors ml-4">
+                Lihat Gallery
+            </a>
+        </div>
+        
+        <div class="mt-8 bg-yellow-100 border border-yellow-400 text-yellow-700 px-4 py-3 rounded">
+            <h4 class="font-semibold">Cara Test:</h4>
+            <ol class="list-decimal list-inside mt-2 space-y-1">
+                <li>Klik test viewer untuk membuka Three.js viewer</li>
+                <li>Buka Developer Tools (F12) untuk melihat console log</li>
+                <li>Periksa apakah model berhasil dimuat atau ada error</li>
+                <li>Test kontrol mouse untuk rotasi, zoom, dan pan</li>
+            </ol>
+        </div>
+        
+        <div class="mt-4 bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded">
+            <h4 class="font-semibold">Troubleshooting:</h4>
+            <ul class="list-disc list-inside mt-2 space-y-1">
+                <li>Jika muncul error "File model tidak dapat dimuat", periksa console log</li>
+                <li>Pastikan file GLB ada di folder public/assets/</li>
+                <li>Periksa apakah path model benar di console log</li>
+                <li>Test dengan simple viewer terlebih dahulu</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
